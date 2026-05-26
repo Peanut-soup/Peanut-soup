@@ -16,7 +16,7 @@ Right now, I am spending my time learning concepts outside of the standard high 
 
 ## 🛠 Featured Project
 
-### [NASDAQ-100 Algorithmic Trading Strategy](https://github.com/Peanut-soup/Project_11)
+### [NASDAQ-100 Algorithmic Trading Strategy](https://github.com/Peanut-soup/Stock-Picker-Project)
 * **What it is:** A historical simulation tool built in MATLAB for my high school computer science class. 
 * **The Result:** It **won first place** in our classroom competition by generating the highest simulated return over a past period of market data using a mock $10,000 starting budget.
 * **Core Concepts:** Demonstrates practical experience with data management (parsing `.csv` and `.txt` files into tables), algorithmic decision-making (using loops and logic for buy/sell triggers), and applied math (Exponential Moving Averages).
